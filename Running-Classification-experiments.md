@@ -10,6 +10,8 @@ The following params should generally always be set when running this file. They
 - `--resume` specifies the absolute path to a model checkpoint to continue training or evaluate.
 - `--log2file` specifies to log all sys.std.out to a log file if True. This can be found in the model directory according to the mode of the model.
 
+Alternatively, if you are working through an IDE, you could make these parameter changes in `utils/config.py`, which will automatically configure the parameters for training the model.
+
 An example prorocentrum classifier training that runs on GPU 0 with a learning rate of 0.001 for 5 epochs, which will be saved to `experiments/proro_run`
 
 ```python main.py --model_dir experiments/proro_run --gpu 0 --lr 0.001 --epochs 5 ```
