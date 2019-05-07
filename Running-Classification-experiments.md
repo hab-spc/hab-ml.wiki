@@ -31,7 +31,7 @@ By default, once training is done and saved to your specified `--model_dir`, it 
 
 The evaluation is run by using the same script. As an example, the following command completes evaluation for the trained model above on the validation set and on the same GPU:
 
-```python main.py --mode val --gpu 0 --resume experiments/proro_run```
+```python main.py --mode val --gpu 0 --resume experiments/proro_run/model_best.pth.tar```
 
 The results will be saved to a `val.log`, while generated figures will be saved to a subdir `experiments/proro_run/figs/`.
 
