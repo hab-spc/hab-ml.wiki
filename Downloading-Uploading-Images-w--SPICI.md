@@ -4,8 +4,8 @@ Process for downloading images given a specific time query and preprocesses it i
 ## How to use it
 ```
 python prepare_db.py \
---search_param_file=/data6/lekevin/hab-master/hab-spc/experiments/field/time_period.txt \
---image_output_path=/data6/lekevin/hab-master/hab-spc/experiments/field/images/ \
---meta_output_path=/data6/lekevin/hab-master/hab-spc/experiments/field/hab_field.csv
+--search-param-file experiments/time_period.txt \
+--image-output-path /data6/phytoplankton-db/proro/proro_test/ \
+--meta-output-path /data6/phytoplankton-db/csv/proro_test.csv
 ```
 
