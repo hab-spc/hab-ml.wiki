@@ -3,6 +3,10 @@ For this research, there are several datasets to be kept track of when training/
 
 ## Dataset Table
 
+Naming Conventions
+- field --> insitu
+- invitro --> invitro
+
 1. HAB_Field17-18
 
 * Description: in situ dataset from 2017-2018
