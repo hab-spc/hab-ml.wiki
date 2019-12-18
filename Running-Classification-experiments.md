@@ -35,3 +35,17 @@ The evaluation is run by using the same script. As an example, the following com
 
 The results will be saved to a `val.log`, while generated figures will be saved to a subdir `experiments/proro_run/figs/`.
 
+# Generate Model Report
+```
+mkdir reports
+cp report.ipynb reports/
+```
+Modify the following cells
+```
+sys.path.insert(0, str(Path('__file__').resolve().parents[3]))
+
+from utils.report_generator import ReportGenerator
+model_path = < FILL IN >
+pred_path_with = < FILL IN >
+report = ReportGenerator(csv_fname=pred_path_with,model_path=model_path)
+```
